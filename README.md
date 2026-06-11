@@ -205,3 +205,5 @@ When adding new tests:
 ## License
 
 MIT
+
+Proudly Made in Nebraska. Go Big Red! 🌽 https://xkcd.com/2347/
